@@ -3,6 +3,9 @@
 ## Project Overview
 This project bridges the gap between *Logistics Operations* and *Financial Risk*. Working in supply chain support, I identified that shipment delays are often treated as technical issues rather than financial ones. I built this end-to-end pipeline to quantify exactly how much money is "leaking" from the business due to these delays.
 
+### Data Source
+The data used in this audit is the *DataCo Smart Supply Chain Dataset* from [Kaggle](https://kaggle.com). It contains 180k+ records of transactional and shipping data.
+
 ## Tech Stack
 * *SQL:* Data Aggregation and Categorical Grouping.
 * *Python:* Data Cleaning, OLS Regression (Statsmodels), T-Testing.

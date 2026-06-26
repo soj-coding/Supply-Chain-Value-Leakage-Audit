@@ -21,3 +21,9 @@ The data used in this audit is the *DataCo Smart Supply Chain Dataset* from  htt
 
 ---
 Note: This project was a proactive initiative to demonstrate how technical EDI and logistics data can be used for financial auditing and profit recovery.
+
+## 👤 Author
+
+**Sojarna Dutta**
+MA Applied Economics | Associate Analyst
+[LinkedIn](https://www.linkedin.com/in/sojarna-dutta) · [GitHub](https://github.com/soj-coding)
